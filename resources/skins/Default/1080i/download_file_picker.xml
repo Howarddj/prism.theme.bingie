@@ -342,7 +342,8 @@
                         <aligny>center</aligny>
                         <textcolor>$INFO[Skin.String(GeneralTextColor)]</textcolor>
                         <focusedcolor>$INFO[Skin.String(ButtonFocusTextColor)]</focusedcolor>
-                        <texturefocus border="12" colordiffuse="$INFO[Skin.String(ButtonFocusColor)]">bingie_panel.png</texturefocus>
+                        <disabledcolor>$INFO[Skin.String(ButtonDisableTextColor)]</disabledcolor>
+                        <texturefocus border="10" colordiffuse="$INFO[Skin.String(ButtonFocusColor)]">diffuse/panel.png</texturefocus>
                         <texturenofocus></texturenofocus>
                         <pulseonselect>false</pulseonselect>
                         <label>$ADDON[plugin.video.prism 30946]</label>
@@ -355,7 +356,8 @@
                         <aligny>center</aligny>
                         <textcolor>$INFO[Skin.String(GeneralTextColor)]</textcolor>
                         <focusedcolor>$INFO[Skin.String(ButtonFocusTextColor)]</focusedcolor>
-                        <texturefocus border="12" colordiffuse="$INFO[Skin.String(ButtonFocusColor)]">bingie_panel.png</texturefocus>
+                        <disabledcolor>$INFO[Skin.String(ButtonDisableTextColor)]</disabledcolor>
+                        <texturefocus border="10" colordiffuse="$INFO[Skin.String(ButtonFocusColor)]">diffuse/panel.png</texturefocus>
                         <texturenofocus></texturenofocus>
                         <pulseonselect>false</pulseonselect>
                         <label>$ADDON[plugin.video.prism 30947]</label>
@@ -374,7 +376,8 @@
                         <aligny>center</aligny>
                         <textcolor>$INFO[Skin.String(GeneralTextColor)]</textcolor>
                         <focusedcolor>$INFO[Skin.String(ButtonFocusTextColor)]</focusedcolor>
-                        <texturefocus border="12" colordiffuse="$INFO[Skin.String(ButtonFocusColor)]">bingie_panel.png</texturefocus>
+                        <disabledcolor>$INFO[Skin.String(ButtonDisableTextColor)]</disabledcolor>
+                        <texturefocus border="10" colordiffuse="$INFO[Skin.String(ButtonFocusColor)]">diffuse/panel.png</texturefocus>
                         <texturenofocus></texturenofocus>
                         <pulseonselect>false</pulseonselect>
                         <label>[B]$ADDON[plugin.video.prism 30948][/B]</label>
@@ -387,7 +390,8 @@
                         <aligny>center</aligny>
                         <textcolor>$INFO[Skin.String(GeneralTextColor)]</textcolor>
                         <focusedcolor>$INFO[Skin.String(ButtonFocusTextColor)]</focusedcolor>
-                        <texturefocus border="12" colordiffuse="$INFO[Skin.String(ButtonFocusColor)]">bingie_panel.png</texturefocus>
+                        <disabledcolor>$INFO[Skin.String(ButtonDisableTextColor)]</disabledcolor>
+                        <texturefocus border="10" colordiffuse="$INFO[Skin.String(ButtonFocusColor)]">diffuse/panel.png</texturefocus>
                         <texturenofocus></texturenofocus>
                         <pulseonselect>false</pulseonselect>
                         <label>$ADDON[plugin.video.prism 30459]</label>

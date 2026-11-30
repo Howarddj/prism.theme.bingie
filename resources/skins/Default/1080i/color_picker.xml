@@ -42,10 +42,10 @@
             <align>right</align>
             <aligny>center</aligny>
             <textoffsetx>24</textoffsetx>
-            <textcolor>$INFO[Skin.String(GeneralTextColor)]</textcolor>
+            <textcolor>$INFO[Skin.String(BingieButtonTextColor)]</textcolor>
             <focusedcolor>$INFO[Skin.String(BingieSecondaryButtonFocusTextColor)]</focusedcolor>
-            <texturefocus border="8" colordiffuse="$INFO[Skin.String(ViewDetailsBorderFocusColor)]">bingie_button.png</texturefocus>
-            <texturenofocus border="8" colordiffuse="$INFO[Skin.String(ViewDetailsBorderUnfocusColor)]">bingie_button.png</texturenofocus>
+            <texturefocus border="10" colordiffuse="$INFO[Skin.String(ViewDetailsBorderFocusColor)]">bingie/border/default_button_focus.png</texturefocus>
+            <texturenofocus border="10" colordiffuse="$INFO[Skin.String(ViewDetailsBorderUnfocusColor)]">bingie/border/default_button_focus.png</texturenofocus>
             <pulseonselect>false</pulseonselect>
             <ondown>3110</ondown>
             <label>$ADDON[plugin.video.prism 30855]: [B]$INFO[Window.Property(palettename)][/B]</label>
@@ -203,10 +203,10 @@
                 <align>left</align>
                 <aligny>center</aligny>
                 <textoffsetx>24</textoffsetx>
-                <textcolor>$INFO[Skin.String(GeneralTextColor)]</textcolor>
+                <textcolor>$INFO[Skin.String(BingieButtonTextColor)]</textcolor>
                 <focusedcolor>$INFO[Skin.String(BingieSecondaryButtonFocusTextColor)]</focusedcolor>
-                <texturefocus border="8" colordiffuse="$INFO[Skin.String(ViewDetailsBorderFocusColor)]">bingie_button.png</texturefocus>
-                <texturenofocus border="8" colordiffuse="$INFO[Skin.String(ViewDetailsBorderUnfocusColor)]">bingie_button.png</texturenofocus>
+                <texturefocus border="10" colordiffuse="$INFO[Skin.String(ViewDetailsBorderFocusColor)]">bingie/border/default_button_focus.png</texturefocus>
+                <texturenofocus border="10" colordiffuse="$INFO[Skin.String(ViewDetailsBorderUnfocusColor)]">bingie/border/default_button_focus.png</texturenofocus>
                 <pulseonselect>false</pulseonselect>
                 <label>$ADDON[plugin.video.prism 30856]</label>
                 <label2>$INFO[Window.Property(colorstring)]</label2>
@@ -221,10 +221,10 @@
                 <align>center</align>
                 <aligny>center</aligny>
                 <textoffsetx>24</textoffsetx>
-                <textcolor>$INFO[Skin.String(GeneralTextColor)]</textcolor>
+                <textcolor>$INFO[Skin.String(BingieButtonTextColor)]</textcolor>
                 <focusedcolor>$INFO[Skin.String(BingieSecondaryButtonFocusTextColor)]</focusedcolor>
-                <texturefocus border="8" colordiffuse="$INFO[Skin.String(ViewDetailsBorderFocusColor)]">bingie_button.png</texturefocus>
-                <texturenofocus border="8" colordiffuse="$INFO[Skin.String(ViewDetailsBorderUnfocusColor)]">bingie_button.png</texturenofocus>
+                <texturefocus border="10" colordiffuse="$INFO[Skin.String(ViewDetailsBorderFocusColor)]">bingie/border/default_button_focus.png</texturefocus>
+                <texturenofocus border="10" colordiffuse="$INFO[Skin.String(ViewDetailsBorderUnfocusColor)]">bingie/border/default_button_focus.png</texturenofocus>
                 <pulseonselect>false</pulseonselect>
                 <label>$LOCALIZE[190]</label>
                 <onup>3110</onup>
@@ -238,10 +238,10 @@
                 <align>center</align>
                 <aligny>center</aligny>
                 <textoffsetx>24</textoffsetx>
-                <textcolor>$INFO[Skin.String(GeneralTextColor)]</textcolor>
+                <textcolor>$INFO[Skin.String(BingieButtonTextColor)]</textcolor>
                 <focusedcolor>$INFO[Skin.String(BingieSecondaryButtonFocusTextColor)]</focusedcolor>
-                <texturefocus border="8" colordiffuse="$INFO[Skin.String(ViewDetailsBorderFocusColor)]">bingie_button.png</texturefocus>
-                <texturenofocus border="8" colordiffuse="$INFO[Skin.String(ViewDetailsBorderUnfocusColor)]">bingie_button.png</texturenofocus>
+                <texturefocus border="10" colordiffuse="$INFO[Skin.String(ViewDetailsBorderFocusColor)]">bingie/border/default_button_focus.png</texturefocus>
+                <texturenofocus border="10" colordiffuse="$INFO[Skin.String(ViewDetailsBorderUnfocusColor)]">bingie/border/default_button_focus.png</texturenofocus>
                 <pulseonselect>false</pulseonselect>
                 <label>$ADDON[plugin.video.prism 30857]</label>
                 <onup>3110</onup>
